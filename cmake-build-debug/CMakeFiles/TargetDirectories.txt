@@ -1,0 +1,3 @@
+C:/Users/smart/CLionProjects/matrizes/cmake-build-debug/CMakeFiles/matrizes.dir
+C:/Users/smart/CLionProjects/matrizes/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/smart/CLionProjects/matrizes/cmake-build-debug/CMakeFiles/rebuild_cache.dir
